@@ -1,0 +1,26 @@
+[
+    {
+        "id": "001",
+        "question": "What is RAG?",
+        "expected_output": "RAG combines retrieval with generation.",
+        "context": [
+            "RAG retrieves relevant external information to generate grounded answers."
+        ]
+    },
+    {
+        "id": "002",
+        "question": "What is Agentic AI?",
+        "expected_output": "Agentic AI uses agents to pursue goals through planning and actions.",
+        "context": [
+            "AI agents can plan tasks, use tools and take actions to achieve objectives."
+        ]
+    },
+    {
+        "id": "003",
+        "question": "What is LangGraph?",
+        "expected_output": "LangGraph is a framework for building stateful agent workflows.",
+        "context": [
+            "LangGraph supports stateful workflows using nodes, edges and conditional routing."
+        ]
+    }
+]

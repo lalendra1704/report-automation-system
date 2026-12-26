@@ -1,0 +1,41 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.env
+.env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Database
+*.db
+*.db-*
+
+# Generated files
+data/
+logs/
+generated_report/
+evaluation_reports/
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Frontend
+node_modules/
+frontend/dist/
