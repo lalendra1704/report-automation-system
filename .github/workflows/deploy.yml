@@ -65,6 +65,18 @@ jobs:
           npm ci
           npm run build
 
+      - name: Debug OIDC Claims
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const token = await core.getIDToken('sts.amazonaws.com');
+            const claims = JSON.parse(
+              Buffer.from(token.split('.')[1], 'base64url').toString()
+            );
+            console.log('Subject:', claims.sub);
+            console.log('Audience:', claims.aud);
+            console.log('Issuer:', claims.iss);
+
       # 5. AWS authentication using OIDC
       - name: Configure AWS credentials
         uses: aws-actions/configure-aws-credentials@v4
